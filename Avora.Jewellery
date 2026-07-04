@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Avora Jewellery | Premium Luxury Collection</title>
+ <style>
+ /* ==========================================
+ 🎨 DESIGN: PREMIUM LUXURY PINK & WHITE PALETTE
+ ========================================== */
+ :root {
+ --primary-pink: #FFF0F2; /* Soft luxury background */
+ --accent-pink: #F3C6CC; /* Rose gold accent tone */
+ --deep-rose: #A36B73; /* Focus actions, headers, and hovers */
+ --luxury-dark: #2C2526; /* Clean high-contrast typography */
+ --pure-white: #FFFFFF;
+ --shadow-lux: 0 10px 30px rgba(163, 107, 115, 0.06);
+ --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+ }
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: '-apple-system', BlinkMacSystemFont, 'Segoe UI', Roboto,
+Helvetica, Arial, sans-serif;
+ scroll-behavior: smooth;
+ }
+ body {
+ background-color: var(--pure-white);
+ color: var(--luxury-dark);
+ overflow-x: hidden;
+ opacity: 0;
+ animation: pageFadeIn 0.8s forwards;
+ }
+ @keyframes pageFadeIn {
+ to { opacity: 1; }
+ }
+ /* 🚚 DELIVERY: TOP INFOBAR */
+ .announcement-bar {
+ background-color: var(--accent-pink);
+ color: var(--luxury-dark);
+ text-align: center;
+ padding: 0.6rem;
+ font-size: 0.8rem;
+ font-weight: 600;
+ letter-spacing: 1.5px;
+ text-transform: uppercase;
+ }
+ /* 🏠 HOME: NAVIGATION */
+ nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 1.5rem 8%;
+ background-color: rgba(255, 255, 255, 0.95);
+ backdrop-filter: blur(10px);
+ position: sticky;
+ top: 0;
+ z-index: 500;
+ border-bottom: 1px solid var(--primary-pink);
+ }
+ .logo {
+ font-size: 1.8rem;
+ font-weight: 700;
+ letter-spacing: 4px;
+ color: var(--luxury-dark);
+ text-transform: uppercase;
+ text-decoration: none;
+ }
+ .nav-links {
+ display: flex;
+ list-style: none;
+ gap: 2.5rem;
+ }
+ .nav-links a {
+ text-decoration: none;
+ color: var(--luxury-dark);
+ font-weight: 500;
+ font-size: 0.9rem;
+ letter-spacing: 1px;
+ transition: var(--transition);
+ }
+ .nav-links a:hover {
+ color: var(--deep-rose);
+ }
+ .nav-icons {
+ display: flex;
+ gap: 1.5rem;
+ align-items: center;
+ }
+ .icon-btn {
+ position: relative;
+ background: none;
+ border: none;
+ font-size: 1.4rem;
+ cursor: pointer;
+ color: var(--luxury-dark);
+ transition: var(--transition);
+ }
+ .icon-btn:hover {
+ transform: scale(1.1);
+ }
+ .badge {
+ position: absolute;
+ top: -6px;
+ right: -8px;
+ background-color: var(--deep-rose);
+ color: white;
+ font-size: 0.65rem;
+ padding: 2px 6px;
+ border-radius: 50%;
+ font-weight: bold;
+ }
+ /* 🏠 HOME: LUXURY HERO BANNER */
+ .hero {
+ background: linear-gradient(rgba(255,240,242,0.4), rgba(255,255,255,0.1)), 
+ url('https://images.unsplash.com/photo-1599643478518-
+a784e5dc4c8f?auto=format&fit=crop&w=1600&q=80') center/cover;
+ height: 75vh;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ padding: 0 10%;
+ }
+ .hero-content {
+ max-width: 600px;
+ transform: translateY(20px);
+ animation: slideUpHero 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+ }
+ @keyframes slideUpHero {
+ to { transform: translateY(0); }
+ }
+ .hero-content h1 {
+ font-size: 3.8rem;
+ font-weight: 300;
+ line-height: 1.15;
+ margin-bottom: 1.5rem;
+ letter-spacing: -1px;
+ }
+ .hero-content p {
+ font-size: 1.1rem;
+ margin-bottom: 2.5rem;
+ color: #4a4a4a;
+ }
+ /* 📱 BUTTONS GENERAL CLASS */
+ .btn-luxury {
+ display: inline-block;
+ padding: 1.1rem 2.8rem;
+ background-color: var(--luxury-dark);
+ color: var(--pure-white);
+ text-decoration: none;
+ text-transform: uppercase;
+ font-size: 0.8rem;
+ letter-spacing: 2px;
+ font-weight: 600;
+ transition: var(--transition);
+ border: none;
+ cursor: pointer;
+ border-radius: 2px;
+ }
+ .btn-luxury:hover {
+ background-color: var(--deep-rose);
+ transform: translateY(-2px);
+ box-shadow: 0 10px 20px rgba(163, 107, 115, 0.2);
+ }
+ /* ⚙️ ENGINE: IN-BROWSER PRODUCT EDITOR ACCESS BUTTON */
+ .admin-controls {
+ padding: 2rem 8% 0;
+ display: flex;
+ justify-content: flex-end;
+ }
+ .btn-admin {
+ background-color: var(--primary-pink);
+ color: var(--deep-rose);
+ border: 1px dashed var(--deep-rose);
+ padding: 0.6rem 1.2rem;
+ font-size: 0.85rem;
+ font-weight: 600;
+ cursor: pointer;
+ transition: var(--transition);
+ border-radius: 4px;
+ }
+ .btn-admin:hover {
+ background-color: var(--accent-pink);
+ color: var(--luxury-dark);
+ }
+ /* 🚚 DELIVERY FRAMEWORK STRIP */
+ .delivery-bar {
+ display: flex;
+ justify-content: space-around;
+ background-color: var(--primary-pink);
+ padding: 2rem;
+ text-align: center;
+ margin: 2rem 8%;
+ border-radius: 4px;
+ gap: 1.5rem;
+ }
+ .delivery-item h4 {
+ font-size: 1rem;
+ color: var(--luxury-dark);
+ margin-bottom: 0.3rem;
+ font-weight: 600;
+ }
+ .delivery-item p {
+ font-size: 0.85rem;
+ color: #666;
+ }
+ /* 💎 SHOP: RESPONSIVE DYNAMIC PRODUCT GRID ELEMENTS */
+ .shop-container {
+ padding: 4rem 8%;
+ }
+ .section-header {
+ text-align: center;
+ margin-bottom: 4rem;
+ }
+ .section-header h2 {
+ font-size: 2.4rem;
+ font-weight: 400;
+ letter-spacing: 2px;
+ margin-bottom: 0.6rem;
+ text-transform: uppercase;
+ }
+ .product-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+ gap: 3rem;
+ }
+ .product-card {
+ background: var(--pure-white);
+ border-radius: 6px;
+ overflow: hidden;
+ position: relative;
+ box-shadow: var(--shadow-lux);
+ transition: var(--transition);
+ display: flex;
+ flex-direction: column;
+ }
+ .product-card:hover {
+ transform: translateY(-8px);
+ box-shadow: 0 20px 40px rgba(163, 107, 115, 0.12);
+ }
+ /* 💎 SHOP: PRODUCT PHOTOS DISPLAY CONFIG */
+ .product-img-wrapper {
+ position: relative;
+ background-color: var(--primary-pink);
+ height: 340px;
+ overflow: hidden;
+ cursor: pointer;
+ }
+ .product-img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ transition: var(--transition);
+ }
+ .product-card:hover .product-img {
+ transform: scale(1.06);
+ }
+ /* 🏠 HOME: TAGS (NEW ARRIVALS / BEST SELLERS) */
+ .tag {
+ position: absolute;
+ top: 15px;
+ left: 15px;
+ background-color: var(--accent-pink);
+ color: var(--luxury-dark);
+ padding: 4px 12px;
+ font-size: 0.7rem;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 1px;
+ border-radius: 2px;
+ z-index: 10;
+ }
+ /* ❤️ WISHLIST: INTERACTIVE ICON BUTTON OVERLAY */
+ .wishlist-btn {
+ position: absolute;
+ top: 15px;
+ right: 15px;
+ background: var(--pure-white);
+ border: none;
+ width: 38px;
+ height: 38px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ cursor: pointer;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+ font-size: 1.1rem;
+ transition: var(--transition);
+ z-index: 10;
+ }
+ .wishlist-btn.active {
+ color: #e66767;
+ }
+ /* 💎 SHOP: DETAILS & PRICING METRICS LAYOUT */
+ .product-info {
+ padding: 1.5rem;
+ text-align: center;
+ display: flex;
+ flex-direction: column;
+ flex-grow: 1;
+ }
+ .product-title {
+ font-size: 1.15rem;
+ font-weight: 500;
+ margin-bottom: 0.5rem;
+ letter-spacing: 0.5px;
+ }
+ .product-desc {
+ font-size: 0.85rem;
+ color: #777;
+ margin-bottom: 1.2rem;
+ flex-grow: 1;
+ line-height: 1.5;
+ }
+ .product-price {
+ font-size: 1.25rem;
+ font-weight: 600;
+ color: var(--luxury-dark);
+ margin-bottom: 1.5rem;
+ }
+ /* 🛒 CART & 🛍 BUY NOW BUTTON CONTROLS */
+ .action-btns {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 0.6rem;
+ }
+ .btn-secondary {
+ padding: 0.7rem;
+ background-color: var(--primary-pink);
+ color: var(--luxury-dark);
+ border: none;
+ font-size: 0.75rem;
+ font-weight: 700;
+ cursor: pointer;
+ text-transform: uppercase;
+ letter-spacing: 1px;
+ transition: var(--transition);
+ border-radius: 2px;
+ }
+ .btn-secondary:hover {
+ background-color: var(--accent-pink);
+ }
+ /* SLIDE-OUT PANEL SYSTEM HOOKS (CART, WISHLIST, CHECKOUT) */
+ .panel {
+ position: fixed;
+ top: 0;
+ right: -100%;
+ width: 100%;
+ max-width: 460px;
+ height: 100%;
+ background-color: var(--pure-white);
+ box-shadow: -10px 0 40px rgba(0,0,0,0.08);
+ z-index: 2000;
+ transition: right 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+ display: flex;
+ flex-direction: column;
+ padding: 2.5rem;
+ }
+ .panel.active {
+ right: 0;
+ }
+ .panel-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 2rem;
+ border-bottom: 1px solid var(--primary-pink);
+ padding-bottom: 1.2rem;
+ }
+ .close-panel {
+ background: none;
+ border: none;
+ font-size: 1.4rem;
+ cursor: pointer;
+ color: #888;
+ transition: var(--transition);
+ }
+ .close-panel:hover {
+ color: var(--luxury-dark);
+ }
+ .panel-content {
+ overflow-y: auto;
+ flex-grow: 1;
+ padding-right: 0.5rem;
+ }
+ .panel-item {
+ display: flex;
+ gap: 1.2rem;
+ align-items: center;
+ margin-bottom: 1.5rem;
+ border-bottom: 1px solid var(--primary-pink);
+ padding-bottom: 1.2rem;
+ }
+ .panel-item img {
+ width: 80px;
+ height: 80px;
+ object-fit: cover;
+ border-radius: 4px;
+ background-color: var(--primary-pink);
+ }
+ /* 💳 CHECKOUT FORM CONTROL MODULES */
+ .form-group {
+ margin-bottom: 1.2rem;
+ text-align: left;
+ }
+ .form-group label {
+ display: block;
+ font-size: 0.85rem;
+ margin-bottom: 0.4rem;
+ font-weight: 600;
+ color: #555;
+ }
+ .form-group input, .form-group select, .form-group textarea {
+ width: 100%;
+ padding: 0.8rem;
+ border: 1px solid var(--accent-pink);
+ border-radius: 4px;
+ font-size: 0.95rem;
+ color: var(--luxury-dark);
+ background-color: var(--pure-white);
+ outline: none;
+ transition: var(--transition);
+ }
+ .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+ border-color: var(--deep-rose);
+ box-shadow: 0 0 0 3px rgba(163, 107, 115, 0.1);
+ }
+ .order-summary-box {
+ background-color: var(--primary-pink);
+ padding: 1.2rem;
+ margin-top: 1.5rem;
+ border-radius: 4px;
+ border-left: 3px solid var(--deep-rose);
+ }
+ /* MODAL INFRASTRUCTURE WINDOW INTERFACES */
+ .modal {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ background-color: rgba(44, 37, 38, 0.4);
+ backdrop-filter: blur(4px);
+ z-index: 2500;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ opacity: 0;
+ pointer-events: none;
+ transition: opacity 0.4s ease;
+ }
+ .modal.active {
+ opacity: 1;
+ pointer-events: auto;
+ }
+ .modal-body {
+ background-color: var(--pure-white);
+ padding: 2.5rem;
+ border-radius: 8px;
+ width: 90%;
+ max-width: 600px;
+ position: relative;
+ transform: scale(0.9);
+ transition: var(--transition);
+ }
+ .modal.active .modal-body {
+ transform: scale(1);
+ }
+ /* 🏠 HOME: CUSTOMER REVIEWS MODULE */
+ .reviews {
+ background-color: var(--primary-pink);
+ padding: 5rem 8%;
+ text-align: center;
+ }
+ .review-slider {
+ display: flex;
+ gap: 2rem;
+ overflow-x: auto;
+ padding: 1rem 0;
+ snap-type: x mandatory;
+ }
+ .review-card {
+ background: var(--pure-white);
+ padding: 2.5rem;
+ border-radius: 6px;
+ min-width: 320px;
+ flex: 1;
+ box-shadow: var(--shadow-lux);
+ snap-align: center;
+ text-align: left;
+ }
+ .stars {
+ color: var(--deep-rose);
+ margin-bottom: 0.8rem;
+ font-size: 1.1rem;
+ }
+ /* 📩 CONTACT & CORPORATE POLICIES FOOTER FRAMEWORK */
+ footer {
+ background-color: var(--luxury-dark);
+ color: var(--pure-white);
+ padding: 5rem 8% 2rem;
+ }
+ .footer-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 4rem;
+ margin-bottom: 4rem;
+ }
+ .footer-col h3 {
+ font-size: 1.1rem;
+ margin-bottom: 1.5rem;
+ letter-spacing: 1.5px;
+ text-transform: uppercase;
+ color: var(--accent-pink);
+ font-weight: 600;
+ }
+ .footer-col p, .footer-col ul {
+ font-size: 0.9rem;
+ color: #b5aeb0;
+ line-height: 1.8;
+ list-style: none;
+ }
+ .footer-col ul li {
+ margin-bottom: 0.8rem;
+ }
+ .footer-col a {
+ color: #b5aeb0;
+ text-decoration: none;
+ transition: var(--transition);
+ }
+ .footer-col a:hover {
+ color: var(--accent-pink);
+ }
+ .social-buttons {
+ display: flex;
+ gap: 1rem;
+ margin-top: 1.5rem;
+ }
+ /* 📱 BUTTONS: BRAND INTERFACE LINKS */
+ .social-btn {
+ background-color: rgba(255,255,255,0.06);
+ color: white;
+ padding: 0.7rem 1.4rem;
+ text-decoration: none;
+ font-size: 0.85rem;
+ border-radius: 4px;
+ transition: var(--transition);
+ font-weight: 500;
+ border: 1px solid rgba(255,255,255,0.1);
+ }
+ .social-btn:hover {
+ background-color: var(--deep-rose);
+ border-color: var(--deep-rose);
+ }
+ .footer-bottom {
+ text-align: center;
+ border-top: 1px solid #3d3536;
+ padding-top: 2rem;
+ font-size: 0.8rem;
+ color: #73686a;
+ }
+ /* RESPONSIVE LAYOUT RESPONSIVENESS MEDIA HOOKS */
+ @media (max-width: 768px) {
+ nav { flex-direction: column; gap: 1.2rem; padding: 1.5rem; }
+ .nav-links { gap: 1.5rem; wrap: wrap; justify-content: center; }
+ .hero { height: 60vh; }
+ .hero-content h1 { font-size: 2.6rem; }
+ .delivery-bar { flex-direction: column; gap: 1.5rem; margin: 1rem 4%; }
+ .panel { max-width: 100%; }
+ .admin-controls { justify-content: center; }
+ }
+ </style>
+</head>
+<body>
+ <!-- 🚚 DELIVERY INFO MODULE -->
+ <div class="announcement-bar">✨ Premium Luxury Collection Available Across
+India | Prepaid & COD Modes Active ✨</div>
+ <!-- 🏠 HOME: NAVIGATION COMPONENT -->
+ <nav>
+ <a href="#" class="logo">Avora</a>
+ <ul class="nav-links">
+ <li><a href="#">Home</a></li>
+ <li><a href="#shop">Shop Collection</a></li>
+ <li><a href="#reviews">Testimonials</a></li>
+ <li><a href="#contact">Contact</a></li>
+ </ul>
+ <div class="nav-icons">
+ <button class="icon-btn" onclick="togglePanel('wishlist-panel')">❤️<span
+class="badge" id="wishlist-count">0</span></button>
+ <button class="icon-btn" onclick="togglePanel('cart-panel')">🛒<span
+class="badge" id="cart-count">0</span></button>
+ </div>
+ </nav>
+ <!-- 🏠 HOME: HERO BANNER DESIGN -->
+ <section class="hero">
+ <div class="hero-content">
+ <h1>Timeless Luxury,<br>Designed For Elegance</h1>
+ <p>Explore striking minimal aesthetics crafted meticulously with tarnish-free,
+hypoallergenic structural profiles to complement your personal aura.</p>
+ <button class="btn-luxury"
+onclick="document.getElementById('shop').scrollIntoView()">Explore
+Collection</button>
+ </div>
+ </section>
+ <!-- ⚙️ CUSTOM EDIT / MANAGEMENT INTERACTIVE AREA -->
+ <div class="admin-controls">
+ <button class="btn-admin" onclick="toggleModal('product-modal')">➕ Add New
+Collection Item (Edit Site)</button>
+ </div>
+ <!-- 🚚 DELIVERY PARAMETER DISPLAY STRIP -->
+ <div class="delivery-bar">
+ <div class="delivery-item">
+ <h4>🚚 Home Delivery Network</h4>
+ <p>Insured safe courier routes across India</p>
+ </div>
+ <div class="delivery-item">
+ <h4>⏱️ Estimated Window</h4>
+ <p>Arrives securely packed in 3–7 Days</p>
+ </div>
+ <div class="delivery-item">
+ <h4>📍 Order Tracking Integration</h4>
+ <p>Real-Time Tracking System (coming soon)</p>
+ </div>
+ </div>
+ <!-- 💎 SHOP: INTERACTIVE PRODUCT DISPLAY CATALOG MODULE -->
+ <section class="shop-container" id="shop">
+ <div class="section-header">
+ <h2>The Catalog</h2>
+ <p>Click on any image wrapper to look over product specific details</p>
+ </div>
+ <div class="product-grid" id="product-display">
+ <!-- Dynamic Engine scripts populate cards here -->
+ </div>
+ </section>
+ <!-- 🏠 HOME: REVIEWS MODULE -->
+ <section class="reviews" id="reviews">
+ <div class="section-header">
+ <h2>Verified Customer Reviews</h2>
+ <p>True reviews directly submitted from our creative circle</p>
+ </div>
+ <div class="review-slider">
+ <div class="review-card">
+ <div class="stars">⭐⭐⭐⭐⭐</div>
+ <p>"The shine threshold on the Pearl Drop structure holds up perfectly.
+Incredible tarnish protection layer."</p>
+ <strong style="display:block; margin-top:1.2rem; font-size:0.85rem;
+color:var(--deep-rose);">- Megha S.</strong>
+ </div>
+ <div class="review-card">
+ <div class="stars">⭐⭐⭐⭐⭐</div>
+ <p>"Premium packaging modules delivered within 4 days to Bangalore.
+The weight profiles feel completely luxury."</p>
+ <strong style="display:block; margin-top:1.2rem; font-size:0.85rem;
+color:var(--deep-rose);">- Rohan K.</strong>
+ </div>
+ <div class="review-card">
+ <div class="stars">⭐⭐⭐⭐微</div>
+ <p>"Exceptional response mechanics via their primary WhatsApp node.
+Highly recommend choosing the secure COD option."</p>
+ <strong style="display:block; margin-top:1.2rem; font-size:0.85rem;
+color:var(--deep-rose);">- Aditi G.</strong>
+ </div>
+ </div>
+ </section>
+ <!-- 🛒 SLIDE-OUT PANEL: CART MODULE INTERFACE -->
+ <div class="panel" id="cart-panel">
+ <div class="panel-header">
+ <h2>Shopping Cart 🛒</h2>
+ <button class="close-panel" onclick="togglePanel('cart-panel')">✕</button>
+ </div>
+ <div class="panel-content" id="cart-items">
+ <!-- Dynamic cart item records inject here -->
+ </div>
+ <div style="margin-top: auto; border-top: 1px solid var(--primary-pink); paddingtop: 1.5rem;">
+ <h3 style="display: flex; justify-content: space-between;"><span>Subtotal:
+</span> <span>₹<span id="cart-total-price">0</span></span></h3>
+ <button class="btn-luxury" style="width: 100%; margin-top: 1.5rem;"
+onclick="openCheckout()">Proceed To Shipping</button>
+ </div>
+ </div>
+ <!-- ❤️ SLIDE-OUT PANEL: WISHLIST MODULE INTERFACE -->
+ <div class="panel" id="wishlist-panel">
+ <div class="panel-header">
+ <h2>Your Wishlist ❤️</h2>
+ <button class="close-panel" onclick="togglePanel('wishlistpanel')">✕</button>
+ </div>
+ <div class="panel-content" id="wishlist-items">
+ <!-- Dynamic wishlist item records inject here -->
+ </div>
+ </div>
+ <!-- 💳 SLIDE-OUT PANEL: SECURE CHECKOUT INTERFACE -->
+ <div class="panel" id="checkout-panel">
+ <div class="panel-header">
+ <h2>Shipping Parameters 💳</h2>
+ <button class="close-panel" onclick="togglePanel('checkoutpanel')">✕</button>
+ </div>
+ <div class="panel-content">
+ <form id="checkout-form" onsubmit="executeOrder(event)">
+ <div class="form-group">
+ <label>Customer Name *</label>
+ <input type="text" id="cust-name" required placeholder="Enter full
+name">
+ </div>
+ <div class="form-group">
+ <label>Phone Number *</label>
+ <input type="tel" id="cust-phone" required placeholder="10-digit mobile
+line">
+ </div>
+ <div class="form-group">
+ <label>Full Delivery Address *</label>
+ <textarea id="cust-address" rows="3" required placeholder="House
+number, Apartment, Street profile"></textarea>
+ </div>
+ <div class="form-group">
+ <label>City *</label>
+ <input type="text" id="cust-city" required>
+ </div>
+ <div class="form-group">
+ <label>State *</label>
+ <input type="text" id="cust-state" required>
+ </div>
+ <div class="form-group">
+ <label>PIN Code *</label>
+ <input type="text" id="cust-pin" required pattern="[0-9]{6}"
+placeholder="6-digit pinpoint code">
+ </div>
+ <div class="form-group">
+ <label>Logistics Payment Option *</label>
+ <select id="payment-mode">
+ <option value="Cash on Delivery (COD)">Cash on Delivery (COD)
+Option</option>
+ <option value="Prepaid (UPI / Cards)">Prepaid (Secure Card/UPI
+Settlement)</option>
+ </select>
+ </div>
+ <div class="order-summary-box">
+ <h4 style="margin-bottom:0.4rem; color:var(--deep-rose)">Order
+Summary</h4>
+ <p style="font-size:0.85rem; line-height:1.5; color:#555;" id="checkoutsummary-text"></p>
+ </div>
+ <button type="submit" class="btn-luxury" style="width:100%; margintop:1.5rem;">Place Order via WhatsApp</button>
+ </form>
+ </div>
+ </div>
+ <!-- ⚙️ RUNTIME MODAL WINDOW: EDIT / PRODUCT GENERATOR
+INJECTION BOX -->
+ <div class="modal" id="product-modal">
+ <div class="modal-body">
+ <button class="close-panel" style="position:absolute; top:20px; right:20px;"
+onclick="toggleModal('product-modal')">✕</button>
+ <h3 style="margin-bottom:1.5rem; letter-spacing:1px; texttransform:uppercase;">Add New Product to Shop</h3>
+ <form id="product-form" onsubmit="appendProduct(event)">
+ <div class="form-group">
+ <label>Jewelry Title *</label>
+ <input type="text" id="new-prod-title" required placeholder="e.g.,
+Ethereal Rose Choker">
+ </div>
+ <div class="form-group">
+ <label>Product Details (Description) *</label>
+ <input type="text" id="new-prod-desc" required placeholder="e.g.,
+Handcrafted tarnish-free plating layers.">
+ </div>
+ <div class="form-group">
+ <label>Product Price (INR) *</label>
+ <input type="number" id="new-prod-price" required placeholder="1499">
+ </div>
+ <div class="form-group">
+ <label>Product Photo (Image URL Link) *</label>
+ <input type="url" id="new-prod-img" required placeholder="Paste clean
+image file source path">
+ <p style="font-size:0.75rem; color:#888; margin-top:0.3rem;">Tip: Paste
+an address from an online image host or Unsplash to populate photos.</p>
+ </div>
+ <div class="form-group">
+ <label>New Arrivals / Best Sellers Tag Placement</label>
+ <select id="new-prod-tag">
+ <option value="">No Tag Classification</option>
+ <option value="New Arrival">New Arrival Tag</option>
+ <option value="Best Seller">Best Seller Tag</option>
+ </select>
+ </div>
+ <button type="submit" class="btn-luxury" style="width:100%; margintop:1rem;">Add Product Instantly</button>
+ </form>
+ </div>
+ </div>
+ <!-- MODAL WINDOW: QUICKVIEW INDIVIDUAL PRODUCT DETAILS -->
+ <div class="modal" id="detail-modal">
+ <div class="modal-body" id="detail-modal-injection">
+ <!-- Individual card variables dynamically injected here -->
+ </div>
+ </div>
+ <!-- 📩 CONTACT & CORPORATE TERMS INFRASTRUCTURE FOOTER -->
+ <footer id="contact">
+ <div class="footer-grid">
+ <div class="footer-col">
+ <h3>Avora Corporate Identity</h3>
+ <p>Engineered to synchronize ultra-premium modern minimalist layouts
+with top-tier structural integrity. All products leverage premium skin-safe metals built
+to survive daily usage cycles.</p>
+ <div class="social-buttons">
+ <!-- 📱 SOCIAL CHANNELS INTEGRATION -->
+ <a href="https://wa.me/917595981862" target="_blank" class="socialbtn">📱 WhatsApp: 7595981862</a>
+ <a href="https://instagram.com/avora_jewellery" target="_blank"
+class="social-btn">📸 Instagram: @avora_jewellery</a>
+ </div>
+ </div>
+ <div class="footer-col">
+ <h3>Logistical Frameworks</h3>
+ <ul>
+ <li><strong>Shipping Policy:</strong> Dispatched securely within 24-48
+business hours inside premium boxed structures.</li>
+ <li><strong>Return Policy:</strong> 7-Day hassle-free replacement
+window upon verified transit structural damage.</li>
+ </ul>
+ </div>
+ <div class="footer-col">
+ <h3>Contact / Quick FAQ</h3>
+ <p style="font-size:0.85rem; color:#b5aeb0; line-height: 1.6;">
+ Have questions or need support? Tap our custom WhatsApp engine
+button above to text us directly 24/7.<br><br>
+ <strong>Q: Does it tarnish?</strong><br>A: No, our premium collections
+feature high-grade protective tarnish-free barrier plating.
+ </p>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p>&copy; 2026 Avora Jewellery. Responsive Layout Built For High-Speed
+Mobile Performance.</p>
+ </div>
+ </footer>
+ <!-- ==========================================
+ ⚙️ INTERACTIVE APPLICATION SCRIPT LOGIC ENGINE
+ ========================================== */ -->
+ <script>
+ // Initial Mock Database catalog mapping state
+ const originalBaseCatalog = [
+ {
+ id: 101,
+ title: "Golden Aura Ring",
+ desc: "18k gold-plated structural minimalist stackable band composition.",
+ price: 1299,
+ tag: "New Arrival",
+ img: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?
+auto=format&fit=crop&w=500&q=80"
+ },
+ {
+ id: 102,
+ title: "Classic Silver Chain Link",
+ desc: "Solid tarnish-free sterling silver premium micro choker layout.",
+ price: 1899,
+ tag: "Best Seller",
+ img: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?
+auto=format&fit=crop&w=500&q=80"
+ },
+ {
+ id: 103,
+ title: "Freshwater Pearl Drops",
+ desc: "Hypoallergenic jewelry hangings with natural high-luster pearl
+modules.",
+ price: 1450,
+ tag: "New Arrival",
+ img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?
+auto=format&fit=crop&w=500&q=80"
+ }
+ ];
+ // Active State Tracking Engine & LocalStorage Persistence Caching
+ let products = JSON.parse(localStorage.getItem('avora_custom_catalog')) ||
+originalBaseCatalog;
+ let cart = [];
+ let wishlist = [];
+ // Dynamic Product Render Engine
+ function renderMainCatalog() {
+ const displayArea = document.getElementById('product-display');
+ if(products.length === 0) {
+ displayArea.innerHTML = `<p style="grid-column: 1/-1; text-align:center;
+color:#777; padding: 3rem 0;">No items found inside the active catalog.</p>`;
+ return;
+ }
+ 
+ displayArea.innerHTML = products.map(prod => `
+ <div class="product-card">
+ <div class="product-img-wrapper"
+onclick="renderDetailsView(${prod.id})">
+ ${prod.tag ? `<span class="tag">${prod.tag}</span>` : ''}
+ <button class="wishlist-btn ${wishlist.includes(prod.id) ? 'active' : ''}"
+onclick="toggleWishlistState(${prod.id}); event.stopPropagation();">❤️</button>
+ <img src="${prod.img}" alt="${prod.title}" class="product-img">
+ </div>
+ <div class="product-info">
+ <h3 class="product-title">${prod.title}</h3>
+ <p class="product-desc">${prod.desc}</p>
+ <div class="product-price">₹${prod.price}</div>
+ <div class="action-btns">
+ <button class="btn-secondary"
+onclick="insertToCartEngine(${prod.id})">Add to Cart</button>
+ <button class="btn-luxury" style="padding:0.6rem; fontsize:0.75rem;" onclick="processImmediatePurchase(${prod.id})">Buy Now</button>
+ </div>
+ </div>
+ </div>
+ `).join('');
+ }
+ // Functional Interface Animation Controllers
+ function togglePanel(id) {
+ document.getElementById(id).classList.toggle('active');
+ }
+ function toggleModal(id) {
+ document.getElementById(id).classList.toggle('active');
+ }
+ // ⚙️ ENGINE: IN-BROWSER PRODUCT EDITOR FUNCTIONAL INPUT
+METHOD
+ function appendProduct(event) {
+ event.preventDefault();
+ 
+ const title = document.getElementById('new-prod-title').value;
+ const desc = document.getElementById('new-prod-desc').value;
+ const price = parseInt(document.getElementById('new-prod-price').value);
+ const img = document.getElementById('new-prod-img').value;
+ const tag = document.getElementById('new-prod-tag').value;
+ 
+ const newProductObj = {
+ id: Date.now(), // Secure runtime unique identifier string timestamp
+ title,
+ desc,
+ price,
+ img,
+ tag
+ };
+ products.push(newProductObj);
+ localStorage.setItem('avora_custom_catalog', JSON.stringify(products));
+ 
+ // Clean interface state
+ document.getElementById('product-form').reset();
+ toggleModal('product-modal');
+ renderMainCatalog();
+ }
+ // 💎 SHOP: PRODUCT DETAILS MODAL QUICKVIEW GENERATION
+ENGINE
+ function renderDetailsView(id) {
+ const match = products.find(p => p.id === id);
+ if(!match) return;
+ const injectionNode = document.getElementById('detail-modal-injection');
+ injectionNode.innerHTML = `
+ <button class="close-panel" style="position:absolute; top:20px; right:20px;"
+onclick="toggleModal('detail-modal')">✕</button>
+ <div style="display:grid; grid-template-columns: 1fr 1fr; gap:2rem; margin-
+top:1rem; align-items:center;">
+ <div style="background-color: var(--primary-pink); height:320px; borderradius:4px; overflow:hidden;">
+ <img src="${match.img}" style="width:100%; height:100%; objectfit:cover;">
+ </div>
+ <div>
+ <span style="font-size:0.75rem; color:var(--deep-rose); fontweight:700; text-transform:uppercase; letter-spacing:1px;">Avora Curated
+Track</span>
+ <h2 style="margin: 0.5rem 0; font-weight:400; texttransform:uppercase;">${match.title}</h2>
+ <div style="font-size:1.4rem; font-weight:600; margin-bottom:1rem;
+color:var(--luxury-dark)">₹${match.price}</div>
+ <p style="font-size:0.9rem; color:#666; margin-bottom:1.5rem; lineheight:1.6">${match.desc}</p>
+ <div style="font-size:0.8rem; color:#444; border-top:1px dashed var(--
+accent-pink); padding-top:1rem; margin-bottom:1.5rem;">
+ ⚙️ <strong>Specifications:</strong> Skin friendly profiles,
+continuous comfort structural rating, advanced electroplated oxidation defenses.
+ </div>
+ <button class="btn-luxury" style="width:100%;"
+onclick="toggleModal('detail-modal'); insertToCartEngine(${match.id});">Add Piece to
+Cart</button>
+ </div>
+ </div>
+ `;
+ toggleModal('detail-modal');
+ }
+ // ❤️ WISHLIST MECHANICS MANAGEMENT
+ function toggleWishlistState(id) {
+ if (wishlist.includes(id)) {
+ wishlist = wishlist.filter(item => item !== id);
+ } else {
+ wishlist.push(id);
+ }
+ updateWishlistInterface();
+ renderMainCatalog();
+ }
+ function updateWishlistInterface() {
+ document.getElementById('wishlist-count').innerText = wishlist.length;
+ const targetContainer = document.getElementById('wishlist-items');
+ 
+ if (wishlist.length === 0) {
+ targetContainer.innerHTML = `<p style="color:#777; text-align:center;
+margin-top:3rem; font-size:0.9rem;">Your custom collection wishlist is empty.</p>`;
+ return;
+ }
+ 
+ const activeWishlistItems = products.filter(p => wishlist.includes(p.id));
+ targetContainer.innerHTML = activeWishlistItems.map(item => `
+ <div class="panel-item">
+ <img src="${item.img}">
+ <div style="flex-grow:1">
+ <h4 style="font-size:0.95rem;">${item.title}</h4>
+ <p style="font-size:0.9rem; font-weight:600; color:var(--deep-rose)">₹
+${item.price}</p>
+ </div>
+ <button style="background:none; border:none; color:var(--luxury-dark);
+cursor:pointer; font-size:1.1rem;" onclick="insertToCartEngine(${item.id})">🛒
+</button>
+ </div>
+ `).join('');
+ }
+ // 🛒 CART DATA OPERATIONS LOGIC
+ function insertToCartEngine(id) {
+ const targetProduct = products.find(p => p.id === id);
+ const verifiedActiveElement = cart.find(item => item.id === id);
+ 
+ if (verifiedActiveElement) {
+ verifiedActiveElement.quantity += 1;
+ } else {
+ cart.push({ ...targetProduct, quantity: 1 });
+ }
+ refreshCartInterfaceState();
+ togglePanel('cart-panel');
+ }
+ // 🛍 BUY NOW IMMEDIATE CHECKOUT ROUTE
+ function processImmediatePurchase(id) {
+ const targetProduct = products.find(p => p.id === id);
+ cart = [{ ...targetProduct, quantity: 1 }];
+ refreshCartInterfaceState();
+ openCheckout();
+ }
+ function removeCartElement(id) {
+ cart = cart.filter(item => item.id !== id);
+ refreshCartInterfaceState();
+ }
+ function refreshCartInterfaceState() {
+ const completeCount = cart.reduce((accum, item) => accum + item.quantity,
+0);
+ const aggregatedFinancialTotal = cart.reduce((accum, item) => accum +
+(item.price * item.quantity), 0);
+ 
+ document.getElementById('cart-count').innerText = completeCount;
+ document.getElementById('cart-total-price').innerText =
+aggregatedFinancialTotal;
+ const cartContainerNode = document.getElementById('cart-items');
+ if (cart.length === 0) {
+ cartContainerNode.innerHTML = `<p style="color:#777; text-align:center;
+margin-top:3rem; font-size:0.9rem;">Your shopping cart is currently empty.</p>`;
+ return;
+ }
+ cartContainerNode.innerHTML = cart.map(item => `
+ <div class="panel-item">
+ <img src="${item.img}">
+ <div style="flex-grow: 1;">
+ <h4 style="font-size:0.95rem;">${item.title}</h4>
+ <p style="font-size:0.85rem; color:#666; margin: 0.2rem 0;">Quantity:
+${item.quantity}</p>
+ <p style="font-size:0.9rem; font-weight:600;">₹${item.price *
+item.quantity}</p>
+ </div>
+ <button style="background:none; border:none; font-size:1.2rem;
+cursor:pointer;" onclick="removeCartElement(${item.id})">🗑</button>
+ </div>
+ `).join('');
+ }
+ // 💳 CHECKOUT OVERLAY PREPARATION ROUTING
+ function openCheckout() {
+ if(cart.length === 0) {
+ alert("Please add items to your cart before proceeding to checkout
+operations.");
+ return;
+ }
+ document.getElementById('cart-panel').classList.remove('active');
+ 
+ const dynamicTotalSum = cart.reduce((acc, current) => acc + (current.price *
+current.quantity), 0);
+ const humanReadableItemSummary = cart.map(item => `${item.title}
+(x${item.quantity})`).join(', ');
+ 
+ document.getElementById('checkout-summary-text').innerText = `Selected
+Items: ${humanReadableItemSummary}\n\nAggregate Accounting Total: ₹
+${dynamicTotalSum}`;
+ togglePanel('checkout-panel');
+ }
+ // 📱 WHATSAPP ROUTING PROTOCOL ENGINE
+ function executeOrder(event) {
+ event.preventDefault();
+ 
+ const name = document.getElementById('cust-name').value;
+ const phone = document.getElementById('cust-phone').value;
+ const streetAddress = document.getElementById('cust-address').value;
+ const city = document.getElementById('cust-city').value;
+ const state = document.getElementById('cust-state').value;
+ const explicitPin = document.getElementById('cust-pin').value;
+ const selectedPaymentMode = document.getElementById('paymentmode').value;
+ 
+ const absoluteTotalFinancialSum = cart.reduce((acc, current) => acc +
+(current.price * current.quantity), 0);
+ const detailedItemsManifestString = cart.map(item => `• ${item.title} [Quantity:
+${item.quantity}] - Price: ₹${item.price * item.quantity}`).join('\n');
+ // Encoded Text string block formatting for secure direct delivery dispatch
+message routing
+ const encryptedTextStringMessage = window.encodeURIComponent(
+`👑 *NEW ORDER DISPATCH - AVORA JEWELLERY* 👑
+📦 *Purchased Inventory Items:*
+${detailedItemsManifestString}
+✨ *Grand Total:* ₹${absoluteTotalFinancialSum}
+💳 *Payment Selection:* ${selectedPaymentMode}
+👤 *Consignee Delivery Logistics:*
+Name: ${name}
+Phone Line: ${phone}
+Address Track: ${streetAddress}, ${city}, ${state}
+PIN Code Target: ${explicitPin}
+---------------------------------
+_System Order transmitted safely via Avora Interactive App Node_`
+ );
+ // Direct route dispatch point targeting your exact business phone line
+ window.open(`https://wa.me/917595981862?
+text=${encryptedTextStringMessage}`, '_blank');
+ }
+ // Initial launch script processing execution call
+ renderMainCatalog();
+ </script>
+</body>
+</html>
